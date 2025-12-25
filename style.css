@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  background: #1e1e1e;
+  color: #f5f5f5;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont;
+}
+
+.app {
+  max-width: 480px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #2a2a2a;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0,0,0,.4);
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 22px;
+}
+
+.desc {
+  font-size: 14px;
+  opacity: .7;
+}
+
+.file {
+  display: inline-block;
+  padding: 10px 14px;
+  background: #444;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 16px;
+}
+
+.file input {
+  display: none;
+}
+
+.row {
+  margin-bottom: 16px;
+}
+
+input[type="number"] {
+  width: 80px;
+  margin-left: 8px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #5aa9ff;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #7bbcff;
+}
+
+#status {
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.preview {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 64px);
+  gap: 6px;
+}
+
+.preview img {
+  width: 64px;
+  image-rendering: pixelated;
+  border-radius: 4px;
+}
